@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Diario del Trabajo</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="progress"></div>
+
+<nav>
+  <div class="nav-main">
+    <span class="nav-logo">El <em>Diario</em> del Trabajo</span>
+  </div>
+</nav>
+
+<div id="hero">
+  <div class="masthead">
+    <h1 class="mast-name">EL DIARIO<br>DEL TRABAJO</h1>
+    <div class="mast-rule"></div>
+  </div>
+  <div class="hero-body">
+    <div class="hero-col">
+      <span class="hero-kicker">Nota de tapa</span>
+      <h2 class="hero-hed">Un puesto desaparece.<br><em>Una persona no.</em></h2>
+      <p class="hero-dek">Cada vez que aparece una tecnología nueva vuelve la misma pregunta: ¿esto nos va a dejar sin trabajo? Con la IA pasa eso, pero más fuerte, porque no automatiza solo lo físico o lo repetitivo. También escribe, diseña, responde, analiza. Toca cosas que hasta hace poco parecían exclusivamente humanas.</p>
+      <p class="hero-dek">No sé si eso es para asustarse o para adaptarse. Probablemente las dos cosas. Lo que sí me parece es que decir "la IA nos reemplaza" es demasiado simple. Algunos trabajos van a desaparecer, otros van a cambiar tanto que casi no se van a reconocer, y en el medio hay personas que tienen que encontrar cómo seguir adelante con lo que tienen.</p>
+    </div>
+    <div class="hero-col">
+      <span class="hero-kicker">Los datos centrales</span>
+      <div class="hero-stat">
+        <p class="stat-num">83<span>M</span></p>
+        <p class="stat-desc">Puestos en riesgo de desplazamiento · WEF</p>
+      </div>
+      <div class="hero-stat">
+        <p class="stat-num">47<span>%</span></p>
+        <p class="stat-desc">De los empleos son automatizables · Oxford</p>
+      </div>
+      <div class="hero-stat">
+        <p class="stat-num">14<span>M</span></p>
+        <p class="stat-desc">Nuevos roles proyectados para 2027 · WEF</p>
+      </div>
+      <p class="hero-byline">Fuentes: World Economic Forum · Frey & Osborne, Oxford</p>
+    </div>
+  </div>
+</div>
+
+<div id="problema" class="wrap">
+  <div class="inner">
+    <h2 class="hed reveal">La IA no reemplaza todo el trabajo.<br><em>Pero sí está cambiando muchas tareas.</em></h2>
+    <div class="two-col reveal">
+      <div class="body-text">
+        <div class="pull-quote">"Esto no es nuevo. La IA es el capítulo actual de algo que viene pasando desde hace mucho."</div>
+        <p>Cada cierto tiempo aparece una tecnología que cambia cómo se trabaja, y eso siempre genera miedo, resistencia y después adaptación. Lo que cambia ahora es el alcance.</p>
+        <p>La IA generativa no solo hace tareas físicas o mecánicas: redacta, responde consultas, ordena información, genera imágenes, resume documentos. Eso afecta trabajos administrativos, creativos, técnicos, de atención al público.</p>
+      </div>
+      <div class="body-text">
+        <p>No necesariamente elimina un puesto de un día para el otro, pero puede vaciar de contenido una parte importante de lo que alguien hacía.</p>
+        <p>Y ahí está el problema más difícil, que no es tecnológico sino humano. Detrás de cada tarea que se automatiza hay alguien que venía construyendo algo: una forma de trabajar, una rutina, una identidad ligada a lo que hacía. Cuando eso cambia rápido, reinsertarse en el mercado laboral deja de sonar como una oportunidad y empieza a sonar como una exigencia difícil de cumplir.</p>
+      </div>
+    </div>
+
+    
+    <div class="ret-figura reveal" style="margin-top:56px">
+      <div class="ret-figura-img">
+        
+        
+        <img src="img/office3.jpg" alt="Oficina vacía">
+        <div class="ret-img-ph" style="height:100%;min-height:200px">
+          <span class="ph-icon">🖼</span>
+          <p class="ph-lbl">Imagen · metáfora</p>
+        </div>
+      </div>
+      <p class="ret-figura-label">Metáfora — El escritorio que nadie limpia</p>
+    </div>
+
+  </div>
+</div>
+
+<div id="tl-outer">
+  <div id="tl-track">
+    <div id="tl-sticky">
+      <div class="tl-head">
+        <div class="tl-head-top">
+          <span class="tl-head-kicker">03 — De la máquina industrial a la inteligencia artificial</span>
+          <span class="tl-head-kicker" id="tl-num">1 de 7</span>
+        </div>
+        <h2 class="tl-head-hed">Cada época automatizó algo. <em>Cada época transformó el trabajo.</em></h2>
+      </div>
+      <div class="tl-nav">
+        <div class="tl-bar-wrap"><div class="tl-bar-fill" id="tl-prog"></div></div>
+        <div class="tl-dots" id="tl-dots"></div>
+      </div>
+      <div class="tl-area">
+        <div class="tl-inner" id="tl-inner">
+
+          <div class="tl-card on">
+          <div class="tl-card-img">
+            
+             <img src="img/fabrica.jpg" alt="Fábrica de vapor, Revolución Industrial 1760s">
+            <div class="tl-card-img-ph">
+              <span class="ph-icon">🖼</span>
+              <p class="ph-lbl">Foto de archivo · B&W</p>
+            </div>
+          </div>
+          <div class="tl-card-body">
+            <p class="tl-c-year">1760</p>
+            <h3 class="tl-c-h">Revolución Industrial</h3>
+            <p class="tl-c-task">Qué cambió</p>
+            <p class="tl-c-p">Las máquinas de vapor transformaron la producción textil y manufacturera. Muchos oficios artesanales perdieron peso. El trabajo se industrializó: más rápido, más a escala, más impersonal.</p>
+            <p class="tl-c-cambio"><strong>Cambio principal</strong>De la fuerza manual a la producción mecanizada.</p>
+          </div>
+          </div>
+
+          <div class="tl-card">
+          <div class="tl-card-img">
+            
+            <img src="img/ford.jpg" alt="Línea de montaje Ford, Detroit 1913">
+            <div class="tl-card-img-ph">
+              <span class="ph-icon">🖼</span>
+              <p class="ph-lbl">Foto de archivo · B&W</p>
+            </div>
+          </div>
+          <div class="tl-card-body">
+            <p class="tl-c-year">1913</p>
+            <h3 class="tl-c-h">Línea de montaje</h3>
+            <p class="tl-c-task">Qué cambió</p>
+            <p class="tl-c-p">Ford popularizó la cadena de montaje y el trabajo se fragmentó. Cada persona hacía una parte pequeña del proceso, una y otra vez. La relación entre el trabajador y lo que producía se hizo mucho más distante.</p>
+            <p class="tl-c-cambio"><strong>Cambio principal</strong>De producir piezas completas a ejecutar tareas fragmentadas.</p>
+          </div>
+          </div>
+
+          <div class="tl-card">
+          <div class="tl-card-img">
+            
+            <img src="img/computadora.jpg" alt="Primeras computadoras, operadores, 1960s"> 
+            <div class="tl-card-img-ph">
+              <span class="ph-icon">🖼</span>
+              <p class="ph-lbl">Foto de archivo · B&W</p>
+            </div>
+          </div>
+          <div class="tl-card-body">
+            <p class="tl-c-year">1950–70</p>
+            <h3 class="tl-c-h">Las primeras computadoras</h3>
+            <p class="tl-c-task">Qué cambió</p>
+            <p class="tl-c-p">Las empresas empezaron a procesar información con sistemas informáticos. Cálculos, archivos, registros: todo empezó a digitalizarse. La oficina no desapareció, pero cambió.</p>
+            <p class="tl-c-cambio"><strong>Cambio principal</strong>De gestionar información en papel a procesarla digitalmente.</p>
+          </div>
+          </div>
+
+          <div class="tl-card">
+          <div class="tl-card-img">
+            
+            <img src="img/personal_pc.jpg" alt="Computadora personal, oficina, 1980s">
+            <div class="tl-card-img-ph">
+              <span class="ph-icon">🖼</span>
+              <p class="ph-lbl">Foto de archivo · B&W</p>
+            </div>
+          </div>
+          <div class="tl-card-body">
+            <p class="tl-c-year">1980–90</p>
+            <h3 class="tl-c-h">La PC e internet</h3>
+            <p class="tl-c-task">Qué cambió</p>
+            <p class="tl-c-p">La computadora personal llevó la automatización al escritorio de cada uno. Tareas que antes necesitaban varios empleados empezaron a resolverse con software.</p>
+            <p class="tl-c-cambio"><strong>Cambio principal</strong>De tareas analógicas a flujos digitales.</p>
+          </div>
+          </div>
+
+          <div class="tl-card">
+          <div class="tl-card-img">
+            
+            <img src="img/maquina-modified.jpg" alt="Cajero automático, robot industrial, 2000s">
+            <div class="tl-card-img-ph">
+              <span class="ph-icon">🖼</span>
+              <p class="ph-lbl">Foto de archivo · B&W</p>
+            </div>
+          </div>
+          <div class="tl-card-body">
+            <p class="tl-c-year">2000–10</p>
+            <h3 class="tl-c-h">Plataformas y robots</h3>
+            <p class="tl-c-task">Qué cambió</p>
+            <p class="tl-c-p">Cajeros automáticos, sistemas de atención al cliente, procesos industriales robotizados. En muchos trabajos la persona dejó de ejecutar todo y pasó a controlar o intervenir cuando algo fallaba.</p>
+            <p class="tl-c-cambio"><strong>Cambio principal</strong>De operar procesos a supervisarlos.</p>
+          </div>
+          </div>
+
+          <div class="tl-card">
+          <div class="tl-card-img">
+            
+            <img src="img/ia.avif" alt="Interfaz IA, ChatGPT, pantalla moderna"> 
+            <div class="tl-card-img-ph">
+              <span class="ph-icon">🖼</span>
+              <p class="ph-lbl">Foto de archivo · B&W</p>
+            </div>
+          </div>
+          <div class="tl-card-body">
+            <p class="tl-c-year">2020→</p>
+            <h3 class="tl-c-h">IA generativa</h3>
+            <p class="tl-c-task">Qué cambió</p>
+            <p class="tl-c-p">La diferencia con las etapas anteriores es que la IA no solo automatiza lo mecánico: también produce texto, imagen, código, análisis. Por eso genera tanta incomodidad — toca trabajos que parecían estar más a salvo.</p>
+            <p class="tl-c-cambio"><strong>Cambio principal</strong>De usar herramientas digitales a trabajar junto a sistemas inteligentes.</p>
+          </div>
+          </div>
+
+          <div class="tl-card">
+            <div class="tl-card-img">
+              
+              
+              <img src="img/personamirandodelante.avif" alt="Persona mirando el horizonte">
+              <div class="tl-card-img-ph">
+                <span class="ph-icon">🖼</span>
+                <p class="ph-lbl">Foto · cierre reflexivo</p>
+              </div>
+            </div>
+            <div class="tl-card-body">
+              <p class="tl-c-year" style="font-size:20px;margin-bottom:8px">Cada etapa eliminó ciertas formas de trabajo.</p>
+              <h3 class="tl-c-h" style="font-size:18px">Pero también obligó a crear otras.</h3>
+              <p class="tl-c-p" style="margin-top:12px">La IA es un capítulo más de esa historia, aunque más rápido e incómodo que los anteriores. Y la velocidad importa: las personas necesitan tiempo para adaptarse.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="tl-arrow">Seguí leyendo <span>↓</span></div>
+    </div>
+  </div>
+</div>
+
+<div id="desaparecieron" class="wrap">
+  <div class="inner">
+    <h2 class="hed reveal">Algunos trabajos quedaron atrás.<br><em>Las personas, no.</em></h2>
+    <div class="body-text reveal" style="max-width:680px;margin-bottom:0">
+      <p>La historia del trabajo está llena de puestos que alguna vez fueron necesarios y hoy casi no existen. Estos puestos no desaparecieron porque las personas dejaran de tener valor. Desaparecieron porque una tarea específica dejó de necesitarse de la misma manera.</p>
+    </div>
+    <div class="tarjetas-grid reveal">
+
+      <div class="tarjeta">
+        <div class="tarjeta-img">
+          
+           <img src="img/telefonista.jpg" alt="Telefonista de central">
+          <div class="tarjeta-img-ph">
+            <span class="ph-icon">📷</span>
+            <p class="ph-lbl">Foto de archivo · blanco y negro</p>
+          </div>
+        </div>
+        <div class="tarjeta-body">
+          <p class="tarjeta-oficio">Telefonista de central</p>
+          <p class="tarjeta-desc">Conectaba llamadas manualmente entre líneas. Requería atención constante, precisión y mucho trato con personas. Primero las centrales automáticas, después la telefonía móvil, fueron haciendo ese rol innecesario.</p>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-img">
+          
+         <img src="img/ascensorista.jpg" alt="Ascensorista">
+          <div class="tarjeta-img-ph">
+            <span class="ph-icon">📷</span>
+            <p class="ph-lbl">Foto de archivo · blanco y negro</p>
+          </div>
+        </div>
+        <div class="tarjeta-body">
+          <p class="tarjeta-oficio">Ascensorista</p>
+          <p class="tarjeta-desc">Operaba los ascensores antes de que fueran automáticos. Implicaba conocer el edificio, guiar a la gente, hacer que algo técnico se sintiera cotidiano. Cuando los ascensores empezaron a funcionar solos, el puesto se fue apagando.</p>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-img">
+          
+          <img src="img/fotografia.jpg" alt="Revelador fotográfico">
+          <div class="tarjeta-img-ph">
+            <span class="ph-icon">📷</span>
+            <p class="ph-lbl">Foto de archivo · blanco y negro</p>
+          </div>
+        </div>
+        <div class="tarjeta-body">
+          <p class="tarjeta-oficio">Revelador fotográfico</p>
+          <p class="tarjeta-desc">Trabajaba con rollos, químicos y laboratorio oscuro. La fotografía digital no solo cambió el soporte: eliminó gran parte del proceso.</p>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-img">
+          
+          <img src="img/videoclub.jpg" alt="Empleado de videoclub">
+          <div class="tarjeta-img-ph">
+            <span class="ph-icon">📷</span>
+            <p class="ph-lbl">Foto de archivo · blanco y negro</p>
+          </div>
+        </div>
+        <div class="tarjeta-body">
+          <p class="tarjeta-oficio">Empleado de videoclub</p>
+          <p class="tarjeta-desc">Recomendaba películas, ordenaba el stock, conocía los gustos de los clientes habituales. El streaming hizo que alquilar una película pareciera algo del pasado en muy poco tiempo.</p>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-img">
+          
+          <img src="img/peaje.jpg" alt="Cobrador de peaje">
+          <div class="tarjeta-img-ph">
+            <span class="ph-icon">📷</span>
+            <p class="ph-lbl">Foto de archivo · blanco y negro</p>
+          </div>
+        </div>
+        <div class="tarjeta-body">
+          <p class="tarjeta-oficio">Cobrador de peaje manual</p>
+          <p class="tarjeta-desc">Recibía el pago, daba cambio, hacía que los autos siguieran circulando. Con los sistemas electrónicos la cabina dejó de necesitar una persona adentro.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mensaje-wrap reveal">
+      <h3 class="mensaje-hed">Cuando una tarea deja de ser necesaria,<br>un puesto puede desaparecer.<br><em>Pero la historia no termina ahí.</em></h3>
+      <p class="mensaje-body">En todos estos casos, las personas que ocupaban esos roles no desaparecieron con ellos. Se adaptaron, migraron a otras tareas y llevaron consigo experiencia, criterio y habilidades que ninguna máquina puede copiar de un día para el otro.</p>
+    </div>
+  </div>
+</div>
+
+<div id="cambiaron" class="wrap">
+  <div class="inner">
+    <h2 class="hed reveal">No todo reemplazo es desaparición.<br><em>A veces es transformación.</em></h2>
+    <div class="body-text reveal" style="max-width:680px;margin-bottom:0">
+      <p>Muchas profesiones no desaparecen por completo. Cambian sus herramientas, sus tiempos y sus tareas. Lo que cambia es el centro del trabajo: menos ejecución repetitiva, más criterio. Menos carga operativa, más análisis. Menos tarea mecánica, más decisión humana.</p>
+    </div>
+    <div class="cambios-grid reveal">
+      <div class="cambio-item">
+        <p class="cambio-antes">Antes</p>
+        <h3 class="cambio-hed">Atención al cliente</h3>
+        <p class="cambio-body">Responder consultas repetidas, registrar reclamos, derivar llamadas. Una parte importante del tiempo era tarea de rutina.</p>
+        <p class="cambio-nuevo">Los bots pueden resolver las consultas más simples y repetidas. Pero cuando el caso es confuso, urgente o emocionalmente cargado, todavía hace falta alguien que entienda qué está pasando y decida.</p>
+      </div>
+      <div class="cambio-item">
+        <p class="cambio-antes">Antes</p>
+        <h3 class="cambio-hed">Diseño gráfico</h3>
+        <p class="cambio-body">Llegar a una primera propuesta podía llevar horas. Tipografías, composición, paletas: todo desde cero.</p>
+        <p class="cambio-nuevo">Hoy una herramienta de IA genera opciones en segundos. El diseñador sigue siendo necesario, pero su trabajo se concentra más en elegir y corregir que en producir desde cero.</p>
+      </div>
+      <div class="cambio-item">
+        <p class="cambio-antes">Antes</p>
+        <h3 class="cambio-hed">Redacción y comunicación</h3>
+        <p class="cambio-body">Producir textos de cero, desde el primer borrador hasta la versión final. Noticias de rutina, informes, resúmenes — todo manual.</p>
+        <p class="cambio-nuevo">La IA puede escribir borradores y resumir textos. Pero saber qué decir, qué no decir, qué tono usar y qué consecuencia puede tener un mensaje es otra cosa.</p>
+      </div>
+      <div class="cambio-item">
+        <p class="cambio-antes">Antes</p>
+        <h3 class="cambio-hed">Administración y contabilidad</h3>
+        <p class="cambio-body">Registrar, clasificar, calcular y archivar. Alta carga operativa, bajo margen de decisión.</p>
+        <p class="cambio-nuevo">Muchos sistemas ya registran y calculan automáticamente. Eso reduce trabajo operativo pero hace más importante entender qué significan los datos, no solo cargarlos.</p>
+      </div>
+    </div>
+
+    
+    <div class="ret-figura reveal" style="margin-top:56px">
+      <div class="ret-figura-img" style="display:grid;grid-template-columns:1fr 1px 1fr;aspect-ratio:16/6">
+        <div style="overflow:hidden;position:relative">
+          
+          
+          <img src="img/libreria.webp" style="width:100%;height:100%;object-fit:cover;filter:grayscale(100%);opacity:.7">
+          <div class="ret-img-ph" style="height:100%;min-height:200px">
+            <span class="ph-icon">🖼</span>
+            <p class="ph-lbl">1970 — biblioteca</p>
+          </div>
+        </div>
+        <div style="background:var(--ink)"></div>
+        <div style="overflow:hidden;position:relative">
+          
+          
+          <img src="img/ChatGPT.webp" style="width:100%;height:100%;object-fit:cover;filter:grayscale(100%);opacity:.7">
+          <div class="ret-img-ph" style="height:100%;min-height:200px">
+            <span class="ph-icon">🖼</span>
+            <p class="ph-lbl">2024 — pantalla</p>
+          </div>
+        </div>
+      </div>
+      <p class="ret-figura-label">Antítesis — La misma búsqueda, dos mundos</p>
+    </div>
+
+  </div>
+</div>
+
+<div id="reinventa" class="wrap">
+  <div class="inner">
+    <h2 class="hed reveal">Reinventarse no es fácil.<br><em>Pero es posible.</em></h2>
+    <div class="reinventa-grid reveal">
+      <div class="reinventa-block">
+        <p>"Reinventate" es una de esas frases que suena bien cuando la dice alguien que no está en la situación. Para quien pierde tareas o espacio en el mercado laboral, no es motivación: es una exigencia concreta que requiere tiempo, energía y recursos que no siempre se tienen.</p>
+        <p>Aprender algo nuevo lleva tiempo. Implica aceptar que algo que uno sabía hacer quizás ya no alcanza.</p>
+        <div class="frase-final">Un puesto puede desaparecer. Una habilidad puede transformarse. Una trayectoria puede cambiar de dirección. La persona no se borra.</div>
+      </div>
+      <div class="reinventa-block">
+        <p>En un contexto con más automatización, algunas habilidades se vuelven más valiosas justamente porque son difíciles de replicar: pensamiento crítico, empatía, responsabilidad, creatividad.</p>
+        <p>La IA puede acelerar procesos y generar respuestas, pero no puede hacerse cargo de las consecuencias humanas de una decisión.</p>
+        <p>El futuro del trabajo no será humano contra máquina. Será humano con máquina, si aprendemos a diseñarlo así.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="cierre">
+  <h2 class="cierre-hed">La tecnología transforma el trabajo.<br><em>El desafío es no dejar a las personas atrás.</em></h2>
+  <p class="cierre-body">La tecnología siempre transformó el trabajo. La IA es un capítulo más de esa historia, aunque más rápido e incómodo que los anteriores. Puede cambiar profesiones, reemplazar tareas y abrir oportunidades nuevas. También puede aumentar las desigualdades si no se acompaña a las personas que quedan en medio del cambio.</p>
+  <p class="cierre-frase">El problema no es qué tan capaz puede llegar a ser una máquina. El problema es qué tan responsables somos nosotros al decidir cómo la usamos y qué hacemos con quienes se ven afectados.</p>
+  <a href="#hero" class="cta">Volver a la primera plana ↑</a>
+</div>
+
+<script>
+  const CARDS = 7;
+  const years = ['1760','1913','1950s','1980s','2000s','2020s','Siempre'];
+
+  const dotsEl = document.getElementById('tl-dots');
+  years.forEach((y, i) => {
+    const d = document.createElement('div');
+    d.className = 'tl-dot'+(i===0?' on':'');
+    d.innerHTML = `<div class="d"></div><span class="dy">${y}</span>`;
+    d.addEventListener('click', () => jumpTo(i));
+    dotsEl.appendChild(d);
+  });
+
+  function jumpTo(idx) {
+    const outer = document.getElementById('tl-outer');
+    const top   = outer.getBoundingClientRect().top + window.scrollY;
+    window.scrollTo({ top: top + idx * 300, behavior: 'smooth' });
+  }
+
+  const inner = document.getElementById('tl-inner');
+  const cards = inner.querySelectorAll('.tl-card');
+  const prog  = document.getElementById('tl-prog');
+  const dots  = dotsEl.querySelectorAll('.tl-dot');
+  const pbar  = document.getElementById('progress');
+  const num   = document.getElementById('tl-num');
+  let lastIdx = -1;
+
+  function updateTL() {
+    const outer  = document.getElementById('tl-outer');
+    const track  = document.getElementById('tl-track');
+    const top    = outer.getBoundingClientRect().top + window.scrollY;
+    const inside = window.scrollY - top;
+    const max    = track.offsetHeight - window.innerHeight;
+    if (inside < 0 || inside > max + 10) return;
+
+    const idx     = Math.min(Math.round(inside / 300), CARDS - 1);
+    const clamped = Math.max(0, idx);
+
+    if (clamped !== lastIdx) {
+      let offset = 0;
+      for (let i = 0; i < clamped; i++) offset += cards[i].offsetWidth + 16;
+      inner.style.transform = `translateX(-${offset}px)`;
+      cards.forEach((c, i) => c.classList.toggle('on', i === clamped));
+      dots.forEach((d, i)  => d.classList.toggle('on', i === clamped));
+      num.textContent = `${clamped + 1} de ${CARDS}`;
+      lastIdx = clamped;
+    }
+    prog.style.width = (Math.min(inside / max, 1) * 100) + '%';
+  }
+
+  function updatePbar() {
+    const total = document.documentElement.scrollHeight - window.innerHeight;
+    pbar.style.width = (window.scrollY / total * 100) + '%';
+  }
+
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+  window.addEventListener('scroll', () => { updateTL(); updatePbar(); }, { passive: true });
+  updateTL();
+</script>
+</body>
+</html>
